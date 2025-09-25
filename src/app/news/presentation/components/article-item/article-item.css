@@ -1,0 +1,14 @@
+.article-card {
+  margin: 4px;
+}
+.action-section{
+  padding-top: 10px;
+  display: flex;
+}
+.action-button{
+  font-size: 12px;
+}
+.default-spacer {
+  flex: 1 1 auto;
+
+}
